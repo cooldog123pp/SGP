@@ -1,0 +1,55 @@
+SGP V1.0.0 （硬件狗哥出品）—PCB Gerber查看器 软件许可协议
+(Freeware License — All Rights Reserved)
+
+Copyright (c) 2026 硬件狗哥 (HW GOGE). All Rights Reserved.
+
+一、授权许可
+1. 本软件（包含 SGP_V1.0.0.exe 可执行程序及配套的规则示例文件、MCP Skill 文档）以“免费闭源软件（Freeware）”形式提供，允许个人及企业用户免费下载、安装与日常使用。
+2. 允许在保持原始发布文件完整、未经任何修改，且保留原作者署名与出处信息的前提下，免费转发与分享本软件安装包。
+
+二、使用限制
+1. 未经作者书面许可，不得出售、出租、许可收费或将本软件作为付费产品进行任何形式的商业转售。
+2. 不得删除、隐藏或篡改软件内的作者署名、版权标识、标题或公众号信息后进行二次打包、改名或冒充发布。
+3. 除适用法律或下述第三方开源协议明确允许的范围外，不得对本软件主体程序进行反编译、反汇编、逆向工程、修补或绕过其完整性校验机制。
+
+三、第三方开源组件与 LGPL v3 特别说明
+1. 本软件动态链接或使用了以下第三方开源组件：
+   - Qt 5.15.2 Open Source（GNU Lesser General Public License v3 / GPL v3）
+   - MinGW-w64 / GCC Runtime Library（GPL v3 with GCC Runtime Library Exception 3.1）
+   - MinGW-w64 winpthreads（MIT / BSD-style License）
+   - zlib 1.2.11（zlib License）
+2. 上述第三方组件的完整版权声明、源码获取地址及许可证原文全文，详见随包分发的 THIRD_PARTY_LICENSES.txt 文件，亦可随时在软件菜单「帮助 -> 开源许可声明...」中查看。
+3. 本协议中的任何限制条款均不影响、也不限制用户依据 GNU LGPL v3 许可条款自行替换兼容版本 Qt 5.15.2 动态链接库（位于 %LOCALAPPDATA%\SmartGerberPilot\SGP_V1.0.0_<CRC32>\ 目录）的正当权利。
+
+四、免责声明
+本软件按“现状”（AS IS）免费提供，不附带任何明示或暗示的担保，包括但不限于适销性、特定用途适用性及无缺陷担保。内置 DFM 分析与 AI MCP 辅助审查结果仅作工程参考，PCB 投板打样前请务必结合板厂工艺规范与最终 CAM 资料进行人工复核。因使用或无法使用本软件（含 DFM / MCP 功能）所导致的任何直接或间接损失，作者不承担法律或经济责任。
+
+--------------------------------------------------------------------------------
+English Summary (For Reference)
+--------------------------------------------------------------------------------
+Copyright (c) 2026 硬件狗哥 (HW GOGE). All Rights Reserved.
+
+This software ("SmartGerberPilot" / "SGP V1.0.0") is distributed as closed-source
+freeware.
+
+1. Grant of License: Individuals and organizations may download, use, and
+   redistribute the unmodified original package free of charge, provided full
+   attribution to the original author is preserved.
+2. Restrictions: Commercial resale, renting, sublicensing for a fee, removing or
+   altering author branding/attribution, and reverse engineering, decompiling,
+   disassembling, or tampering with the proprietary application executable are
+   prohibited except to the extent expressly permitted by applicable law or by
+   applicable third-party open-source licenses.
+3. Third-Party Open-Source Components & LGPL v3 Notice: This software bundles
+   and dynamically links third-party open-source libraries including Qt 5.15.2
+   (GNU LGPL v3), MinGW-w64 / GCC Runtime (GPL v3 + GCC Runtime Library
+   Exception 3.1), winpthreads (MIT/BSD-style), and zlib 1.2.11 (zlib License).
+   Full notices and license texts are provided in THIRD_PARTY_LICENSES.txt and
+   inside the app under "帮助 -> 开源许可声明...". Nothing in this license
+   restricts your right under GNU LGPL v3 to replace compatible Qt 5.15.2
+   dynamic libraries in the runtime directory.
+4. Disclaimer: THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. DFM and MCP analysis results are for reference only;
+   always verify final CAM files with your PCB manufacturer before fabrication.
+   In no event shall the author be liable for any claim, damages, or other
+   liability arising from the use of this software.

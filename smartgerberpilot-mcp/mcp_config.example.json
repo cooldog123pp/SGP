@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "smartgerberpilot": {
+      "url": "http://127.0.0.1:18765/mcp"
+    }
+  },
+  "_alternatives": {
+    "legacy_sse": {
+      "mcpServers": {
+        "smartgerberpilot": {
+          "url": "http://127.0.0.1:18765/sse"
+        }
+      }
+    },
+    "stdio_bridge": {
+      "mcpServers": {
+        "smartgerberpilot": {
+          "command": "C:\\Users\\<YOUR_USER>\\AppData\\Local\\SmartGerberPilot\\SGP_V1.0.0_<CRC32>\\sgp_mcp_bridge.exe",
+          "args": ["--port", "18765"]
+        }
+      }
+    }
+  }
+}
