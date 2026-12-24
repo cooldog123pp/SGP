@@ -8,6 +8,7 @@
 ![输入图片说明](demoimage/%E7%99%BB%E5%BD%95%E7%95%8C%E9%9D%A2.png)
 ---
 ##软件获取
+
 [软件获取以及BUG提交链接！！！！](http://https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU2OTc4ODA4OA==&action=getalbum&album_id=4840050340256808967#wechat_redirect)
 
 ## 一、发行包文件说明
