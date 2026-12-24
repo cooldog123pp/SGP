@@ -9,7 +9,7 @@
 ---
 ##软件获取
 
-[软件获取以及BUG提交链接！！！！](http://https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU2OTc4ODA4OA==&action=getalbum&album_id=4840050340256808967#wechat_redirect)
+[软件获取以及BUG提交链接！！！！](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU2OTc4ODA4OA==&action=getalbum&album_id=4840050340256808967#wechat_redirect)
 
 ## 一、发行包文件说明
 
